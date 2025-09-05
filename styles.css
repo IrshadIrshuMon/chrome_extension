@@ -1,0 +1,83 @@
+/* Button */
+.az-ai-button {
+  background: #4cafef;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 8px;
+}
+.az-ai-button:hover {
+  background: #368ad8;
+}
+
+/* Chatbox */
+#az-ai-chatbox {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 320px;
+  height: 400px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  z-index: 9999;
+}
+
+/* Header */
+.az-chat-header {
+  background: #4cafef;
+  color: white;
+  padding: 8px;
+  border-radius: 12px 12px 0 0;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Messages */
+#az-chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px;
+  font-size: 14px;
+}
+.az-user-msg {
+  background: #e1f5fe;
+  padding: 6px 10px;
+  margin: 4px;
+  border-radius: 8px;
+  align-self: flex-end;
+}
+.az-ai-msg {
+  background: #f1f1f1;
+  padding: 6px 10px;
+  margin: 4px;
+  border-radius: 8px;
+  align-self: flex-start;
+}
+
+/* Input */
+.az-chat-input {
+  display: flex;
+  border-top: 1px solid #ccc;
+}
+.az-chat-input input {
+  flex: 1;
+  border: none;
+  padding: 8px;
+  font-size: 14px;
+}
+.az-chat-input button {
+  background: #4cafef;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  cursor: pointer;
+}

@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Algozenith AI Helper",
+  "version": "1.0",
+  "description": "AI-powered assistant for problem-solving on maang.in",
+  "permissions": ["scripting", "activeTab", "storage"],
+  "host_permissions": ["https://maang.in/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://maang.in/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Algozenith AI Helper"
+  }
+}
